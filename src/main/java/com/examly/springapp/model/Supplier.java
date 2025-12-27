@@ -1,0 +1,55 @@
+package com.examly.springapp.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
+public class Supplier {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private  Long  supplierId;
+    private String supplierName;
+    private String email;
+    private String contactNumber;
+    private String address;
+    public Supplier() {
+    }
+    public Supplier(String supplierName, String email, String contactNumber, String address) {
+        this.supplierName = supplierName;
+        this.email = email;
+        this.contactNumber = contactNumber;
+        this.address = address;
+    }
+    public Long getSupplierId() {
+        return supplierId;
+    }
+    public void setSupplierId(Long supplierId) {
+        this.supplierId = supplierId;
+    }
+    public String getSupplierName() {
+        return supplierName;
+    }
+    public void setSupplierName(String supplierName) {
+        this.supplierName = supplierName;
+    }
+    public String getEmail() {
+        return email;
+    }
+    public void setEmail(String email) {
+        this.email = email;
+    }
+    public String getContactNumber() {
+        return contactNumber;
+    }
+    public void setContactNumber(String contactNumber) {
+        this.contactNumber = contactNumber;
+    }
+    public String getAddress() {
+        return address;
+    }
+    public void setAddress(String address) {
+        this.address = address;
+    }
+}
